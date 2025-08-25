@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Имя Фамилия — Product Designer</title>
+  <meta name="description" content="Портфолио продуктового дизайнера: кейсы с метриками, процесс, контакты." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#FFFFFF;--fg:#0A0A0A;--muted:#525252;--border:#EAEAEA;--accent:#10B981;--radius:12px;--container:1160px;}
+    @media (prefers-color-scheme: dark) {
+      :root{--bg:#0A0A0A;--fg:#F5F5F5;--muted:#A3A3A3;--border:#1F1F1F;}
+    }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);}
+    body{font-family:Manrope,system-ui,-apple-system,'Segoe UI',Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,'Noto Sans','Apple Color Emoji','Segoe UI Emoji'; line-height:1.6;}
+    .container{max-width:var(--container);padding:0 20px;margin:0 auto;}
+    .heading{font-family:'Space Grotesk', Manrope, system-ui; letter-spacing:-.01em;}
+    .muted{color:var(--muted);}
+    .chip{border:1px solid var(--border); border-radius:999px; padding:6px 10px; font-size:13px; line-height:1;}
+    .card{border:1px solid var(--border); border-radius:12px; background:transparent;}
+    .btn{border:1px solid var(--fg); border-radius:12px; padding:10px 16px; text-decoration:none; color:var(--fg); display:inline-flex; align-items:center; gap:8px;}
+    .btn-primary{background:var(--fg); color:var(--bg);}
+    .btn-accent{border-color:var(--accent); color:var(--accent);}
+    a.link{color:var(--fg); text-decoration:underline; text-underline-offset:4px;}
+    img{max-width:100%; display:block;}
+    header.sticky{position:sticky;top:0;z-index:40; backdrop-filter:blur(8px); background:rgba(255,255,255,.78); border-bottom:1px solid var(--border);}
+    @media (prefers-color-scheme: dark) { header.sticky{ background:rgba(10,10,10,.78);} }
+    nav a{opacity:.85; text-decoration:underline; text-underline-offset:4px; text-decoration-color:transparent;}
+    nav a:hover{opacity:1; text-decoration-color:var(--fg);}
+    h1{margin:0;}
+    h2{margin:0 0 24px 0;}
+    section{padding:56px 0;}
+    .grid{display:grid; gap:24px;}
+    .grid-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .grid-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+    .grid-4{grid-template-columns:repeat(4,minmax(0,1fr));}
+    @media (max-width:900px){ .grid-2,.grid-3,.grid-4{grid-template-columns:1fr;} }
+    .ratio-16x9{position:relative; padding-bottom:56.25%; overflow:hidden;}
+    .ratio-16x9 > img, .ratio-16x9 > video{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;}
+    footer{border-top:1px solid var(--border); padding:40px 0;}
+  </style>
+</head>
+<body>
+  <header class="sticky">
+    <div class="container" style="height:64px; display:flex; align-items:center; justify-content:space-between;">
+      <a href="#top" class="heading" style="font-weight:600; font-size:18px;">Имя Фамилия</a>
+      <nav style="display:flex; gap:28px; font-size:14px;">
+        <a href="#projects">Кейсы</a>
+        <a href="#process">Процесс</a>
+        <a href="#about">Обо мне</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a href="resume.pdf" class="btn" target="_blank" rel="noreferrer">Резюме</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="container" style="padding-top:56px;">
+      <div class="grid" style="grid-template-columns: 1.2fr .8fr; align-items:center;">
+        <div>
+          <h1 class="heading" style="font-size:56px; font-weight:600;">Привет! Я Имя Фамилия.</h1>
+          <div class="heading" style="font-size:22px; opacity:.85; margin-top:6px;">Product Designer</div>
+          <p class="muted" style="margin-top:18px; max-width:60ch;">
+            Делаю понятные продукты: от исследования до пикселей. Фокус на бизнес‑эффекте и скорости экспериментов.
+          </p>
+          <div style="margin-top:20px; display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="#projects" class="btn">Смотреть кейсы</a>
+            <a href="mailto:you@example.com" class="btn btn-primary">Связаться</a>
+          </div>
+          <div class="muted" style="margin-top:10px; font-size:14px;">Москва · удалённо</div>
+        </div>
+        <div class="ratio-16x9" style="border-radius:12px; overflow:hidden;">
+          <img alt="Рабочее место дизайнера" src="https://images.unsplash.com/photo-1541534401786-2077eed87a54?q=80&w=1600&auto=format&fit=crop">
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container">
+      <h2 class="heading" style="font-size:28px; font-weight:600;">Кейсы</h2>
+      <div class="grid grid-2">
+        <!-- Project 1 -->
+        <article class="card">
+          <div class="ratio-16x9">
+            <img alt="Кейс: Мобильный банк" src="https://images.unsplash.com/photo-1556742400-b5b7c5121f89?q=80&w=1600&auto=format&fit=crop">
+          </div>
+          <div style="padding:18px 20px 20px 20px;">
+            <div style="display:flex; justify-content:space-between; gap:12px; align-items:center;">
+              <h3 class="heading" style="font-size:20px; margin:0;">Мобильный банк · поток платежей</h3>
+              <span class="muted" style="font-size:12px;">2024</span>
+            </div>
+            <p class="muted" style="margin:8px 0 0 0;">Перепроектировал UX платежей: объединение шагов, прогресс, фоновая верификация карт.</p>
+            <div style="margin-top:10px; display:flex; gap:8px; flex-wrap:wrap;">
+              <span class="chip">Fintech</span><span class="chip">iOS/Android</span><span class="chip">Design System</span>
+            </div>
+            <ul style="margin:12px 0 0 0; padding-left:20px;">
+              <li>+18% конверсии</li>
+              <li>−22% времени до транзакции</li>
+              <li>CSAT +0.4</li>
+            </ul>
+            <div style="margin-top:14px;"><a class="link" href="#">Детали кейса</a></div>
+          </div>
+        </article>
+        <!-- Project 2 -->
+        <article class="card">
+          <div class="ratio-16x9">
+            <img alt="Кейс: CRM" src="https://images.unsplash.com/photo-1551281044-8d8f9af9f4a7?q=80&w=1600&auto=format&fit=crop">
+          </div>
+          <div style="padding:18px 20px 20px 20px;">
+            <div style="display:flex; justify-content:space-between; gap:12px; align-items:center;">
+              <h3 class="heading" style="font-size:20px; margin:0;">CRM для отдела продаж</h3>
+              <span class="muted" style="font-size:12px;">2023</span>
+            </div>
+            <p class="muted" style="margin:8px 0 0 0;">Новая воронка, канбан и умные фильтры. Дизайн‑система и компоненты.</p>
+            <div style="margin-top:10px; display:flex; gap:8px; flex-wrap:wrap;">
+              <span class="chip">B2B</span><span class="chip">Web</span><span class="chip">Data Viz</span>
+            </div>
+            <ul style="margin:12px 0 0 0; padding-left:20px;">
+              <li>+35% активных сделок</li>
+              <li>NPS +21</li>
+              <li>Онбординг −50%</li>
+            </ul>
+            <div style="margin-top:14px;"><a class="link" href="#">Детали кейса</a></div>
+          </div>
+        </article>
+        <!-- Project 3 -->
+        <article class="card">
+          <div class="ratio-16x9">
+            <img alt="Кейс: Маркетплейс" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1600&auto=format&fit=crop">
+          </div>
+          <div style="padding:18px 20px 20px 20px;">
+            <div style="display:flex; justify-content:space-between; gap:12px; align-items:center;">
+              <h3 class="heading" style="font-size:20px; margin:0;">Маркетплейс · поиск и фильтры</h3>
+              <span class="muted" style="font-size:12px;">2022</span>
+            </div>
+            <p class="muted" style="margin:8px 0 0 0;">Семантический поиск, быстрые фильтры, скелетоны. Проведено 8 A/B‑тестов.</p>
+            <div style="margin-top:10px; display:flex; gap:8px; flex-wrap:wrap;">
+              <span class="chip">E‑commerce</span><span class="chip">Web/Mobile</span><span class="chip">A/B</span>
+            </div>
+            <ul style="margin:12px 0 0 0; padding-left:20px;">
+              <li>+12% CTR</li>
+              <li>-16% отказов</li>
+              <li>ARPU +7%</li>
+            </ul>
+            <div style="margin-top:14px;"><a class="link" href="#">Детали кейса</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="container">
+      <h2 class="heading" style="font-size:28px; font-weight:600;">Как я работаю</h2>
+      <div class="grid grid-4">
+        <div class="card" style="padding:14px 16px;">
+          <div style="font-size:14px; font-weight:600;">01 Исследование</div>
+          <div class="muted" style="font-size:14px;">Интервью, анализ метрик, формулировка гипотез и Jobs‑to‑be‑Done.</div>
+        </div>
+        <div class="card" style="padding:14px 16px;">
+          <div style="font-size:14px; font-weight:600;">02 Стратегия</div>
+          <div class="muted" style="font-size:14px;">Scope, user journey, KPI, карта влияния на метрики продукта.</div>
+        </div>
+        <div class="card" style="padding:14px 16px;">
+          <div style="font-size:14px; font-weight:600;">03 Дизайн</div>
+          <div class="muted" style="font-size:14px;">Варианты, прототипы, юзабилити‑тесты. Дизайн‑система и токены.</div>
+        </div>
+        <div class="card" style="padding:14px 16px;">
+          <div style="font-size:14px; font-weight:600;">04 Запуск</div>
+          <div class="muted" style="font-size:14px;">Поддержка разработки, эксперименты, измерение результата.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="container">
+      <h2 class="heading" style="font-size:28px; font-weight:600;">Навыки и инструменты</h2>
+      <div class="grid grid-3">
+        <div class="card" style="padding:12px 14px;">Figma / Auto‑layout / Variants</div>
+        <div class="card" style="padding:12px 14px;">Design Systems / Tokens</div>
+        <div class="card" style="padding:12px 14px;">UX Research / JTBD / CustDev</div>
+        <div class="card" style="padding:12px 14px;">A/B Testing / Analytics</div>
+        <div class="card" style="padding:12px 14px;">Prototyping / Motion</div>
+        <div class="card" style="padding:12px 14px;">Accessibility / Writing</div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="container">
+      <h2 class="heading" style="font-size:28px; font-weight:600;">Обо мне</h2>
+      <div class="grid" style="grid-template-columns:2fr 1fr; align-items:start;">
+        <div class="muted" style="font-size:15px;">
+          <p>Продуктовый дизайнер с опытом в финтехе, e‑commerce и B2B. Работаю на стыке исследований, системного дизайна и аналитики.</p>
+          <p>Сильные стороны: дизайн‑системы, прототипирование, защита решений. Командная работа с аналитиками, ПМ и разработчиками.</p>
+        </div>
+        <div class="card" style="padding:18px;">
+          <div style="font-size:14px; font-weight:600;">Быстрые факты</div>
+          <ul style="margin:10px 0 0 16px; padding:0;">
+            <li>Опыт: 5+ лет</li>
+            <li>Дизайн‑системы: да</li>
+            <li>Релокация: рассматриваю</li>
+            <li>Формат: офис / гибрид / удалённо</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container">
+      <h2 class="heading" style="font-size:28px; font-weight:600;">Контакты</h2>
+      <div class="grid" style="grid-template-columns:2fr 1fr; align-items:center;">
+        <div>
+          <div style="font-size:18px; font-weight:600;">Открыт(а) к предложениям и сотрудничеству</div>
+          <div class="muted" style="font-size:14px;">Расскажите коротко о задаче, сроках и контексте продукта — отвечу в течение дня.</div>
+          <div style="margin-top:14px; display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="mailto:you@example.com" class="btn btn-primary">you@example.com</a>
+            <a href="https://www.linkedin.com/in/username" target="_blank" rel="noreferrer" class="btn">LinkedIn</a>
+            <a href="https://yourdomain.com" target="_blank" rel="noreferrer" class="btn btn-accent">Website</a>
+          </div>
+        </div>
+        <div class="card" style="padding:18px;">
+          <div style="font-size:14px; font-weight:600;">Что важно прислать</div>
+          <ul class="muted" style="margin:10px 0 0 16px; padding:0; font-size:14px;">
+            <li>Цель и проблема продукта</li>
+            <li>Ключевые метрики</li>
+            <li>Команда и процессы</li>
+            <li>Сроки и ограничения</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; gap:16px; flex-wrap:wrap; align-items:center; justify-content:space-between; font-size:14px;">
+      <div style="opacity:.8;">© <span id="year"></span> Имя Фамилия. Все права защищены.</div>
+      <div style="opacity:.8; display:flex; gap:16px;">
+        <a href="#projects">Кейсы</a>
+        <a href="#process">Процесс</a>
+        <a href="#about">Обо мне</a>
+        <a href="#contact">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
